@@ -1,4 +1,6 @@
 # VK Музыка → Discord Rich Presence (by Olen.)
+<img width="187" height="194" alt="rsz_6b2eda3fd7e4a" src="https://github.com/user-attachments/assets/38521be5-0c94-47a3-a643-73e91030e435" />
+
 
 Отображение текущего трека из веб-версии ВК Музыки (`vk.com` / `vk.ru` / `https://vk.com`) в статусе Discord с типом активности **«Слушает...»**, обложкой альбома и живой полоской прогресса.
 
